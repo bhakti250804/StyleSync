@@ -1,0 +1,43 @@
+/* StyleSync Design System Tokens */
+:root {
+  /* Primary Palette */
+  --color-ivory: #F7F4EF;
+  --color-charcoal: #252923;
+  --color-sage: #87917A;
+  --color-terracotta: #C98268;
+  --color-sand: #E6DED2;
+
+  /* Supporting Palette */
+  --color-white: #FFFFFF;
+  --color-border: #E8E3DB;
+  --color-muted-text: #77776F;
+  --color-dark-text: #30332D;
+  --color-success: #63836A;
+  --color-error: #C45E56;
+
+  /* Semantic Aliases */
+  --bg-page: var(--color-ivory);
+  --bg-surface: var(--color-white);
+  --bg-subtle: var(--color-sand);
+  --text-primary: var(--color-dark-text);
+  --text-heading: var(--color-charcoal);
+  --text-muted: var(--color-muted-text);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+
+  /* Subtle Elevation */
+  --shadow-card: 0 4px 20px rgba(37, 41, 35, 0.05);
+  --shadow-hover: 0 10px 28px rgba(37, 41, 35, 0.09);
+
+  /* Transitions */
+  --transition-base: 0.2s ease;
+}

@@ -1,0 +1,21 @@
+.error-banner {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  background-color: rgba(196, 94, 86, 0.09);
+  border: 1px solid rgba(196, 94, 86, 0.35);
+  color: var(--color-error);
+  font-size: 0.93rem;
+}
+
+.error-banner-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.error-banner-title {
+  font-weight: 600;
+  margin-bottom: 2px;
+}

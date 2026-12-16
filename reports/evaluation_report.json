@@ -1,0 +1,125 @@
+{
+  "test_samples": 4020,
+  "test_accuracy": 0.8871,
+  "macro_avg": {
+    "precision": 0.8384,
+    "recall": 0.8881,
+    "f1-score": 0.8511,
+    "support": 4020.0
+  },
+  "weighted_avg": {
+    "precision": 0.9005,
+    "recall": 0.8871,
+    "f1-score": 0.89,
+    "support": 4020.0
+  },
+  "per_class_metrics": {
+    "Casual Shoes": {
+      "precision": 0.9191,
+      "recall": 0.7986,
+      "f1_score": 0.8546,
+      "support": 427
+    },
+    "Dresses": {
+      "precision": 0.4444,
+      "recall": 0.9275,
+      "f1_score": 0.6009,
+      "support": 69
+    },
+    "Handbags": {
+      "precision": 0.9922,
+      "recall": 0.9697,
+      "f1_score": 0.9808,
+      "support": 264
+    },
+    "Heels": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1_score": 0.9474,
+      "support": 198
+    },
+    "Jackets": {
+      "precision": 0.5147,
+      "recall": 0.8974,
+      "f1_score": 0.6542,
+      "support": 39
+    },
+    "Jeans": {
+      "precision": 0.9615,
+      "recall": 0.8242,
+      "f1_score": 0.8876,
+      "support": 91
+    },
+    "Kurtas": {
+      "precision": 0.8545,
+      "recall": 0.8267,
+      "f1_score": 0.8404,
+      "support": 277
+    },
+    "Shirts": {
+      "precision": 0.9784,
+      "recall": 0.8465,
+      "f1_score": 0.9077,
+      "support": 482
+    },
+    "Shorts": {
+      "precision": 0.9487,
+      "recall": 0.9024,
+      "f1_score": 0.925,
+      "support": 82
+    },
+    "Sports Shoes": {
+      "precision": 0.7994,
+      "recall": 0.8856,
+      "f1_score": 0.8403,
+      "support": 306
+    },
+    "Tops": {
+      "precision": 0.7197,
+      "recall": 0.6515,
+      "f1_score": 0.6839,
+      "support": 264
+    },
+    "Trousers": {
+      "precision": 0.7778,
+      "recall": 0.9747,
+      "f1_score": 0.8652,
+      "support": 79
+    },
+    "Tshirts": {
+      "precision": 0.9301,
+      "recall": 0.9283,
+      "f1_score": 0.9292,
+      "support": 1060
+    },
+    "Watches": {
+      "precision": 0.9974,
+      "recall": 1.0,
+      "f1_score": 0.9987,
+      "support": 382
+    }
+  },
+  "lowest_performing_classes_by_f1": [
+    {
+      "class": "Dresses",
+      "f1_score": 0.6009
+    },
+    {
+      "class": "Jackets",
+      "f1_score": 0.6542
+    },
+    {
+      "class": "Tops",
+      "f1_score": 0.6839
+    },
+    {
+      "class": "Sports Shoes",
+      "f1_score": 0.8403
+    },
+    {
+      "class": "Kurtas",
+      "f1_score": 0.8404
+    }
+  ],
+  "confusion_matrix_saved_to": "reports/confusion_matrix.png"
+}

@@ -1,0 +1,31 @@
+.empty-state {
+  padding: 48px 28px;
+  text-align: center;
+  border: 1px dashed var(--color-sand);
+  border-radius: var(--radius-md);
+  background-color: var(--color-white);
+}
+
+.empty-state-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 14px;
+  border-radius: 50%;
+  background-color: var(--color-ivory);
+  color: var(--color-sage);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state-title {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.empty-state-message {
+  color: var(--text-muted);
+  max-width: 440px;
+  margin: 0 auto;
+  font-size: 0.95rem;
+}
